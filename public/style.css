@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f1220; color: #eef; }
+header { text-align: center; padding: 14px; }
+h1 { margin: 0; font-size: 1.6rem; }
+header p { margin: 4px 0 0; opacity: .7; font-size: .9rem; }
+main { display: flex; flex-wrap: wrap; gap: 12px; padding: 12px; }
+#viewer { flex: 2 1 380px; height: 60vh; min-height: 320px; background: #161a30; border-radius: 12px; overflow: hidden; }
+canvas { width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+aside { flex: 1 1 280px; }
+h2 { font-size: 1rem; margin: 10px 0 6px; }
+button { margin: 3px; padding: 8px 12px; border: 1px solid #3a4070; border-radius: 8px; background: #1e2340; color: #eef; cursor: pointer; }
+button.active { background: #4b5bd6; border-color: #7f8cff; }
+#info { margin-top: 12px; padding: 12px; background: #1e2340; border-radius: 10px; line-height: 1.5; }
+.effect { border-left: 3px solid #ff5c5c; padding-left: 8px; margin-top: 8px; }

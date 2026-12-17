@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brain Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>🧠 Brain Explorer</h1><p>Крути мозг, нажимай на части и смотри влияние веществ</p></header>
+  <main>
+    <div id="viewer"><canvas id="c"></canvas></div>
+    <aside>
+      <h2>Влияние вещества</h2>
+      <div id="substances"></div>
+      <h2>Отделы мозга</h2>
+      <div id="regions"></div>
+      <div id="info"><p>Выбери отдел мозга или вещество.</p></div>
+    </aside>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
